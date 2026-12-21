@@ -1,0 +1,22 @@
+﻿[PASS] Artist name
+[PASS] Song title
+[PASS] Playlist add
+[PASS] Song duration boundary
+[PASS] Playlist capacity boundary
+[PASS] Empty playlist mostPlayed
+[PASS] Unknown artist name
+[PASS] Invalid song title
+[PASS] Invalid song duration
+[PASS] Play count
+[PASS] Like works
+[PASS] Cannot like more than plays
+[PASS] Cannot add same object twice
+[PASS] Invalid index returns null
+[PASS] getSongs returns separate array
+[PASS] Remove song
+[PASS] Playlist becomes empty
+
+======================
+PASSED: 17
+FAILED: 0
+======================
