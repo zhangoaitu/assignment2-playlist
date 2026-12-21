@@ -1,0 +1,51 @@
+classDiagram
+    class Artist {
+        -String name
+        -String genre
+        -int debutYear
+        +Artist(String, String, int)
+        +getName() String
+        +getGenre() String
+        +getDebutYear() int
+        +isActiveIn(int) boolean
+        +toString() String
+    }
+
+    class Song {
+        -String title
+        -Artist artist
+        -int seconds
+        -int plays
+        -int likes
+        +Song(String, Artist, int)
+        +getTitle() String
+        +getArtist() Artist
+        +getSeconds() int
+        +getPlays() int
+        +getLikes() int
+        +play() void
+        +like() boolean
+        +likeRate() double
+        +duration() String
+        +toString() String
+    }
+
+    class Playlist {
+        -String name
+        -Song[] songs
+        -int count
+        +Playlist(String, int)
+        +add(Song) boolean
+        +get(int) Song
+        +remove(int) Song
+        +moveUp(int) boolean
+        +playAll() void
+        +totalSeconds() int
+        +mostPlayed() Song
+        +getSongs() Song[]
+        +printReport() void
+        +toString() String
+    }
+
+    Song --> Artist : has one
+    Playlist o--> Song : contains 0..100
