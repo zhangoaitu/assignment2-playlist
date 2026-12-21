@@ -10,8 +10,8 @@ Playlist Manager is a Java application for creating and managing music playlists
 - src/Main.java
 - src/LabTests.java
 - docs/classes.png
-- docs/screenshots/main.txt
-- docs/screenshots/tests.txt
+- docs/screenshots/main.png
+- docs/screenshots/tests.png
 
 ## Compile and Run
 Java 17 or newer.
@@ -40,9 +40,10 @@ Playlist stores references to Song objects. This is aggregation because songs ca
 ![UML Class Diagram](docs/classes.png)
 
 ## Program Output
-[Main output](docs/screenshots/main.txt)
+[Main output](docs/screenshots/main.png)
 
-[Test results](docs/screenshots/tests.txt)
+[Test results](docs/screenshots/tests.png)
 
 ## AI Disclosure
 AI tools were used to assist with understanding requirements, debugging, and reviewing the implementation. The student reviewed and tested the code.
+
