@@ -1,7 +1,7 @@
 ﻿# Playlist Manager
 
 ## Project Description
-Playlist Manager is a Java application for creating and managing music playlists. It demonstrates encapsulation, aggregation, and object sharing.
+Playlist Manager is a Java application for creating and managing music playlists. It demonstrates encapsulation, aggregation, and object sharing. Users can add, remove, and rearrange songs in playlists. The application tracks play counts, likes, and total playlist duration. It also includes tests for normal, boundary, and invalid inputs.
 
 ## Project Structure
 - src/Artist.java
@@ -46,4 +46,5 @@ Playlist stores references to Song objects. This is aggregation because songs ca
 
 ## AI Disclosure
 AI tools were used to assist with understanding requirements, debugging, and reviewing the implementation. The student reviewed and tested the code.
+
 
